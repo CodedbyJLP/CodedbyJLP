@@ -3,9 +3,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="YOUR-CV-OR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/CV-Download-2E7D32?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"></a>
-</p>
+  <a href="mailto:lakshmi.jasti19@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+ </p>
 
 ---
 
