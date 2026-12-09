@@ -18,6 +18,7 @@ I have **5+ years of experience** taking features from design to production. I b
 - 🤖 **AI integration in .NET:** connecting ML models and generative AI to .NET applications through ML.NET, Azure OpenAI, Semantic Kernel and Python ML services exposed as APIs
 - ☁️ **Microsoft Azure:** App Service, Azure Functions, Azure Machine Learning, Azure OpenAI, CI/CD with Azure DevOps
 - 🗄️ **Databases:** relational design and query optimisation in **SQL Server**, plus document modelling in **MongoDB**
+-📋 **Delivery & leadership:** Agile/Scrum, project planning, risk and stakeholder management, taking projects from requirements to release
 
 ---
 
