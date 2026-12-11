@@ -11,7 +11,7 @@
 ## 💼 What I do
 
 I build **scalable, secure applications** with **C# and .NET**, run them on **Microsoft Azure**, and make them smarter by **integrating AI/ML** into them.
-I have **5+ years of experience** taking features from design to production. I bring together solid .NET engineering and practical AI, turning models into features that real users can use.
+I have **4 years of experience** taking features from design to production. I bring together solid .NET engineering and practical AI, turning models into features that real users can use.
 
 **My core skills:**
 - ⚙️ **.NET development:** C#, ASP.NET Core Web APIs, Entity Framework Core, Clean Architecture
